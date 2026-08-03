@@ -63,13 +63,13 @@ export default function ContactForm() {
     <section id="contact" className="py-20 md:py-28 bg-slate-900 relative overflow-hidden">
       {/* Top separating line */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[1px] bg-gradient-to-r from-transparent via-slate-800 to-transparent" />
-      <div className="absolute bottom-1/3 left-0 w-80 h-80 bg-brand-yellow/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-1/3 left-0 w-80 h-80 bg-red-600/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <h2 className="font-sans font-semibold text-xs text-brand-yellow uppercase tracking-widest leading-none">
+          <h2 className="font-sans font-semibold text-xs text-red-500 uppercase tracking-widest leading-none">
             Contato
           </h2>
           <p className="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
@@ -78,7 +78,7 @@ export default function ContactForm() {
           <p className="text-sm sm:text-base text-slate-400">
             Tem alguma dúvida ou precisa de um eletricista agora mesmo? Entre em contato pelos canais diretos ou preencha o formulário e responderemos em minutos.
           </p>
-          <div className="h-1.5 w-20 bg-brand-yellow mx-auto rounded-full mt-4" />
+          <div className="h-1.5 w-20 bg-red-600 mx-auto rounded-full mt-4" />
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
@@ -101,14 +101,14 @@ export default function ContactForm() {
                 href={CONTACT_DATA.whatsappUrl}
                 target="_blank"
                 referrerPolicy="no-referrer"
-                className="bg-slate-950/60 border border-slate-850 rounded-2xl p-5 flex gap-4 hover:border-brand-yellow/30 transition-all duration-300 group"
+                className="bg-slate-950/60 border border-slate-850 rounded-2xl p-5 flex gap-4 hover:border-red-600/40 transition-all duration-300 group"
               >
-                <div className="w-12 h-12 rounded-xl bg-brand-yellow/15 flex items-center justify-center text-brand-yellow shrink-0 group-hover:bg-brand-yellow group-hover:text-slate-950 transition-colors duration-300">
+                <div className="w-12 h-12 rounded-xl bg-red-600/15 flex items-center justify-center text-red-500 shrink-0 group-hover:bg-red-600 group-hover:text-white transition-colors duration-300">
                   <Phone className="w-5 h-5 fill-none stroke-[2.5]" />
                 </div>
                 <div>
                   <h4 className="text-xs font-bold text-slate-400 uppercase tracking-wider">WhatsApp Oficial</h4>
-                  <p className="text-base font-extrabold text-white mt-1 group-hover:text-brand-yellow transition-colors font-mono">
+                  <p className="text-base font-extrabold text-white mt-1 group-hover:text-red-500 transition-colors font-mono">
                     {CONTACT_DATA.phoneDisplay}
                   </p>
                   <p className="text-[10px] text-emerald-400 mt-1 flex items-center gap-1">
@@ -121,14 +121,14 @@ export default function ContactForm() {
               {/* Email channel */}
               <a
                 href={`mailto:${CONTACT_DATA.email}`}
-                className="bg-slate-950/60 border border-slate-850 rounded-2xl p-5 flex gap-4 hover:border-brand-yellow/30 transition-all duration-300 group"
+                className="bg-slate-950/60 border border-slate-850 rounded-2xl p-5 flex gap-4 hover:border-red-600/40 transition-all duration-300 group"
               >
-                <div className="w-12 h-12 rounded-xl bg-brand-yellow/15 flex items-center justify-center text-brand-yellow shrink-0 group-hover:bg-brand-yellow group-hover:text-slate-950 transition-colors duration-300">
+                <div className="w-12 h-12 rounded-xl bg-red-600/15 flex items-center justify-center text-red-500 shrink-0 group-hover:bg-red-600 group-hover:text-white transition-colors duration-300">
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
                   <h4 className="text-xs font-bold text-slate-400 uppercase tracking-wider">E-mail Comercial</h4>
-                  <p className="text-sm font-extrabold text-white mt-1 break-all group-hover:text-brand-yellow transition-colors">
+                  <p className="text-sm font-extrabold text-white mt-1 break-all group-hover:text-red-500 transition-colors">
                     {CONTACT_DATA.email}
                   </p>
                   <p className="text-[10px] text-slate-400 mt-1">Garantia de resposta no mesmo dia</p>
@@ -140,17 +140,17 @@ export default function ContactForm() {
                 href={CONTACT_DATA.addressMapUrl}
                 target="_blank"
                 referrerPolicy="no-referrer"
-                className="bg-slate-950/60 border border-slate-850 rounded-2xl p-5 flex gap-4 hover:border-brand-yellow/30 transition-all duration-300 group"
+                className="bg-slate-950/60 border border-slate-850 rounded-2xl p-5 flex gap-4 hover:border-red-600/40 transition-all duration-300 group"
               >
-                <div className="w-12 h-12 rounded-xl bg-brand-yellow/15 flex items-center justify-center text-brand-yellow shrink-0 group-hover:bg-brand-yellow group-hover:text-slate-950 transition-colors duration-300">
+                <div className="w-12 h-12 rounded-xl bg-red-600/15 flex items-center justify-center text-red-500 shrink-0 group-hover:bg-red-600 group-hover:text-white transition-colors duration-300">
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
                   <h4 className="text-xs font-bold text-slate-400 uppercase tracking-wider">Endereço da Base</h4>
-                  <p className="text-xs font-bold text-white mt-1 leading-normal group-hover:text-brand-yellow transition-colors">
+                  <p className="text-xs font-bold text-white mt-1 leading-normal group-hover:text-red-500 transition-colors">
                     {CONTACT_DATA.address}
                   </p>
-                  <p className="text-[10px] text-brand-yellow mt-1 font-semibold flex items-center gap-1">
+                  <p className="text-[10px] text-red-500 mt-1 font-semibold flex items-center gap-1">
                     Ver no Google Maps &rarr;
                   </p>
                 </div>
@@ -158,7 +158,7 @@ export default function ContactForm() {
 
               {/* Hours channel */}
               <div className="bg-slate-950/60 border border-slate-850 rounded-2xl p-5 flex gap-4">
-                <div className="w-12 h-12 rounded-xl bg-brand-yellow/10 flex items-center justify-center text-brand-yellow shrink-0">
+                <div className="w-12 h-12 rounded-xl bg-red-600/15 flex items-center justify-center text-red-500 shrink-0">
                   <Clock className="w-5 h-5" />
                 </div>
                 <div>
@@ -187,7 +187,7 @@ export default function ContactForm() {
               {/* Field Name */}
               <div className="space-y-1">
                 <label htmlFor="name" className="text-xs font-semibold text-slate-300 block">
-                  Seu Nome Completo <span className="text-brand-yellow">*</span>
+                  Seu Nome Completo <span className="text-red-500">*</span>
                 </label>
                 <input
                   type="text"
@@ -197,7 +197,7 @@ export default function ContactForm() {
                   value={formData.name}
                   onChange={handleChange}
                   placeholder="Ex: João da Silva"
-                  className="w-full bg-slate-900 border border-slate-800 focus:border-brand-yellow/50 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-brand-yellow placeholder:text-slate-500"
+                  className="w-full bg-slate-900 border border-slate-800 focus:border-red-600/50 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-red-600 placeholder:text-slate-500"
                 />
               </div>
 
@@ -215,14 +215,14 @@ export default function ContactForm() {
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="Ex: joao@email.com"
-                    className="w-full bg-slate-900 border border-slate-800 focus:border-brand-yellow/50 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-brand-yellow placeholder:text-slate-500"
+                    className="w-full bg-slate-900 border border-slate-800 focus:border-red-600/50 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-red-600 placeholder:text-slate-500"
                   />
                 </div>
 
                 {/* Field Phone */}
                 <div className="space-y-1">
                   <label htmlFor="phone" className="text-xs font-semibold text-slate-300 block">
-                    WhatsApp / Telefone <span className="text-brand-yellow">*</span>
+                    WhatsApp / Telefone <span className="text-red-500">*</span>
                   </label>
                   <input
                     type="tel"
@@ -232,7 +232,7 @@ export default function ContactForm() {
                     value={formData.phone}
                     onChange={handleChange}
                     placeholder="Ex: (16) 99139-4448"
-                    className="w-full bg-slate-900 border border-slate-800 focus:border-brand-yellow/50 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-brand-yellow placeholder:text-slate-500"
+                    className="w-full bg-slate-900 border border-slate-800 focus:border-red-600/50 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-red-600 placeholder:text-slate-500"
                   />
                 </div>
               </div>
@@ -247,7 +247,7 @@ export default function ContactForm() {
                   name="service"
                   value={formData.service}
                   onChange={handleChange}
-                  className="w-full bg-slate-900 border border-slate-800 focus:border-brand-yellow/50 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-brand-yellow"
+                  className="w-full bg-slate-900 border border-slate-800 focus:border-red-600/50 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-red-600"
                 >
                   {servicesOption.map((opt) => (
                     <option key={opt} value={opt} className="bg-slate-950 text-slate-300">
@@ -260,7 +260,7 @@ export default function ContactForm() {
               {/* Field Message */}
               <div className="space-y-1">
                 <label htmlFor="message" className="text-xs font-semibold text-slate-300 block">
-                  Descreva o que você precisa <span className="text-brand-yellow">*</span>
+                  Descreva o que você precisa <span className="text-red-500">*</span>
                 </label>
                 <textarea
                   id="message"
@@ -270,7 +270,7 @@ export default function ContactForm() {
                   value={formData.message}
                   onChange={handleChange}
                   placeholder="Ex: Preciso de uma adequação de padrão de bifásico para trifásico em minha residência e também de um ponto dedicado para ar-condicionado."
-                  className="w-full bg-slate-900 border border-slate-800 focus:border-brand-yellow/50 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-brand-yellow placeholder:text-slate-500 resize-none"
+                  className="w-full bg-slate-900 border border-slate-800 focus:border-red-600/50 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-red-600 placeholder:text-slate-500 resize-none"
                 />
               </div>
 
@@ -312,11 +312,11 @@ export default function ContactForm() {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full bg-brand-yellow hover:bg-brand-yellow-dark disabled:bg-slate-800 disabled:text-slate-500 text-slate-950 font-extrabold py-4 rounded-xl flex items-center justify-center gap-2 transition-all duration-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-yellow cursor-pointer shadow-md"
+                  className="w-full bg-red-600 hover:bg-red-700 disabled:bg-slate-800 disabled:text-slate-500 text-white font-extrabold py-4 rounded-xl flex items-center justify-center gap-2 transition-all duration-300 text-sm focus:outline-none focus:ring-2 focus:ring-red-600 cursor-pointer shadow-md shadow-red-600/30"
                 >
                   {isSubmitting ? (
                     <span className="flex items-center gap-2">
-                      <svg className="animate-spin h-5 w-5 text-slate-950" fill="none" viewBox="0 0 24 24">
+                      <svg className="animate-spin h-5 w-5 text-white" fill="none" viewBox="0 0 24 24">
                         <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
                         <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
                       </svg>
@@ -324,7 +324,7 @@ export default function ContactForm() {
                     </span>
                   ) : (
                     <>
-                      <Send className="w-4 h-4 fill-slate-950 stroke-none" />
+                      <Send className="w-4 h-4 fill-white stroke-none" />
                       Enviar Solicitação de Orçamento
                     </>
                   )}
@@ -335,7 +335,7 @@ export default function ContactForm() {
 
             {/* Quick response callout */}
             <div className="mt-6 pt-6 border-t border-slate-900 flex items-center gap-2 justify-center text-[11px] text-slate-500">
-              <Sparkles className="w-3.5 h-3.5 text-brand-yellow" />
+              <Sparkles className="w-3.5 h-3.5 text-red-500" />
               Sua resposta será agilizada e direcionada diretamente ao WhatsApp comercial da Smart.
             </div>
 

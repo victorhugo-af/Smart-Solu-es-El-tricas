@@ -30,13 +30,13 @@ export default function AreasServed() {
 
   return (
     <section id="areas-served" className="py-20 md:py-28 bg-slate-950 relative overflow-hidden">
-      <div className="absolute top-1/4 left-0 w-80 h-80 bg-brand-yellow/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/4 left-0 w-80 h-80 bg-red-600/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <h2 className="font-sans font-semibold text-xs text-brand-yellow uppercase tracking-widest leading-none">
+          <h2 className="font-sans font-semibold text-xs text-red-500 uppercase tracking-widest leading-none">
             Cobertura
           </h2>
           <p className="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
@@ -45,7 +45,7 @@ export default function AreasServed() {
           <p className="text-sm sm:text-base text-slate-400">
             Nossa base operacional em Araraquara permite um deslocamento ágil e rápido para residências, condomínios fechados, chácaras e plantas industriais em toda a microrregião.
           </p>
-          <div className="h-1.5 w-20 bg-brand-yellow mx-auto rounded-full mt-4" />
+          <div className="h-1.5 w-20 bg-red-600 mx-auto rounded-full mt-4" />
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -58,11 +58,11 @@ export default function AreasServed() {
                   key={city}
                   className="bg-slate-900 border border-slate-850 p-4 rounded-xl flex items-start gap-3 glow-card group"
                 >
-                  <div className="w-8 h-8 rounded-lg bg-brand-yellow/10 border border-brand-yellow/30 flex items-center justify-center text-brand-yellow shrink-0 group-hover:bg-brand-yellow group-hover:text-slate-950 transition-colors duration-300">
+                  <div className="w-8 h-8 rounded-lg bg-red-600/15 border border-red-600/30 flex items-center justify-center text-red-500 shrink-0 group-hover:bg-red-600 group-hover:text-white transition-colors duration-300">
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <h4 className="font-display font-extrabold text-sm text-white group-hover:text-brand-yellow transition-colors leading-tight">
+                    <h4 className="font-display font-extrabold text-sm text-white group-hover:text-red-500 transition-colors leading-tight">
                       {city}
                     </h4>
                     <span className="text-[10px] font-mono text-slate-400 block mt-1">
@@ -75,7 +75,7 @@ export default function AreasServed() {
 
             {/* Coverage Disclaimer */}
             <div className="bg-slate-900 border border-slate-850 rounded-2xl p-6 flex gap-4 items-start max-w-xl">
-              <ShieldAlert className="w-6 h-6 text-brand-yellow shrink-0 mt-0.5" />
+              <ShieldAlert className="w-6 h-6 text-red-500 shrink-0 mt-0.5" />
               <div className="space-y-1">
                 <h4 className="text-xs font-bold text-white uppercase tracking-wider">Está em outra cidade?</h4>
                 <p className="text-xs text-slate-400 leading-relaxed">
@@ -90,12 +90,12 @@ export default function AreasServed() {
             <div className="bg-slate-900 border border-slate-850 rounded-3xl p-6 sm:p-8 space-y-6 shadow-xl relative overflow-hidden">
               
               {/* Radar Circle Scanning Simulation */}
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 rounded-full border border-brand-yellow/10 pointer-events-none" />
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full border border-brand-yellow/20 pointer-events-none animate-pulse-slow" />
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 rounded-full border border-red-600/10 pointer-events-none" />
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full border border-red-600/20 pointer-events-none animate-pulse-slow" />
               
               {/* Map Title info */}
               <div className="space-y-1 relative z-10">
-                <span className="text-[10px] font-bold text-brand-yellow uppercase tracking-widest block">
+                <span className="text-[10px] font-bold text-red-500 uppercase tracking-widest block">
                   Logística Operacional
                 </span>
                 <h4 className="font-display font-bold text-lg text-white">
@@ -127,9 +127,9 @@ export default function AreasServed() {
                   href={CONTACT_DATA.whatsappUrl}
                   target="_blank"
                   referrerPolicy="no-referrer"
-                  className="w-full bg-brand-yellow hover:bg-brand-yellow-dark text-slate-950 font-bold py-3 rounded-xl flex items-center justify-center gap-2 transition-colors text-xs"
+                  className="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl flex items-center justify-center gap-2 transition-colors text-xs shadow-md shadow-red-600/30"
                 >
-                  <Zap className="w-4 h-4 fill-slate-950 stroke-none" />
+                  <Zap className="w-4 h-4 fill-white stroke-none" />
                   Chamar Eletricista de Plantão
                 </a>
               </div>

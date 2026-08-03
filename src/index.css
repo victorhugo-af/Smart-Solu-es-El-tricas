@@ -5,10 +5,13 @@
   --font-display: "Outfit", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", monospace;
 
-  --color-brand-yellow: #FACC15; /* Yellow 400 */
-  --color-brand-yellow-dark: #CA8A04; /* Yellow 600 */
-  --color-brand-yellow-light: #FEF08A; /* Yellow 200 */
-  --color-brand-dark: #090D16;
+  --color-brand-red: #DC2626; /* Vibrant Red */
+  --color-brand-red-dark: #B91C1C; /* Dark Red */
+  --color-brand-red-light: #EF4444; /* Light Red */
+  --color-brand-yellow: #DC2626; /* Aliased for backwards compatibility */
+  --color-brand-yellow-dark: #B91C1C;
+  --color-brand-yellow-light: #EF4444;
+  --color-brand-dark: #050505;
   --color-brand-slate: #0F172A;
 
   --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
@@ -27,10 +30,10 @@
 
 @keyframes glow {
   from {
-    text-shadow: 0 0 10px rgba(250, 204, 21, 0.2), 0 0 20px rgba(250, 204, 21, 0.1);
+    text-shadow: 0 0 10px rgba(220, 38, 38, 0.25), 0 0 20px rgba(220, 38, 38, 0.15);
   }
   to {
-    text-shadow: 0 0 15px rgba(250, 204, 21, 0.4), 0 0 35px rgba(250, 204, 21, 0.2);
+    text-shadow: 0 0 15px rgba(220, 38, 38, 0.5), 0 0 35px rgba(220, 38, 38, 0.3);
   }
 }
 
@@ -39,15 +42,15 @@
   width: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #090D16;
+  background: #050505;
 }
 ::-webkit-scrollbar-thumb {
   background: #1E293B;
   border-radius: 5px;
-  border: 2px solid #090D16;
+  border: 2px solid #050505;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #FACC15;
+  background: #DC2626;
 }
 
 /* Custom background patterns */
@@ -61,7 +64,7 @@
   transition: all 0.3s ease;
 }
 .glow-card:hover {
-  box-shadow: 0 0 25px -5px rgba(250, 204, 21, 0.15);
-  border-color: rgba(250, 204, 21, 0.3);
+  box-shadow: 0 0 25px -5px rgba(220, 38, 38, 0.3);
+  border-color: rgba(220, 38, 38, 0.5);
 }
 

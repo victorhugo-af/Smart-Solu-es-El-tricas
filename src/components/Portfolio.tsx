@@ -17,14 +17,14 @@ export default function Portfolio() {
   return (
     <section id="portfolio" className="py-20 md:py-28 bg-slate-950 relative overflow-hidden">
       {/* Decorative gradients */}
-      <div className="absolute top-1/4 right-0 w-96 h-96 bg-brand-yellow/5 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/4 left-0 w-80 h-80 bg-brand-yellow/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/4 right-0 w-96 h-96 bg-red-600/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-1/4 left-0 w-80 h-80 bg-red-600/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <h2 className="font-sans font-semibold text-xs text-brand-yellow uppercase tracking-widest leading-none">
+          <h2 className="font-sans font-semibold text-xs text-red-500 uppercase tracking-widest leading-none">
             Portfólio
           </h2>
           <p className="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
@@ -33,7 +33,7 @@ export default function Portfolio() {
           <p className="text-sm sm:text-base text-slate-400">
             Veja com seus próprios olhos o capricho técnico nas nossas instalações na região de Araraquara. Acabamentos perfeitos e segurança homologada.
           </p>
-          <div className="h-1.5 w-20 bg-brand-yellow mx-auto rounded-full mt-4" />
+          <div className="h-1.5 w-20 bg-red-600 mx-auto rounded-full mt-4" />
         </div>
 
         {/* Gallery Layout */}
@@ -41,7 +41,7 @@ export default function Portfolio() {
           {PORTFOLIO_DATA.map((project) => (
             <div
               key={project.id}
-              className="bg-slate-900 border border-slate-850 rounded-2xl overflow-hidden group hover:border-brand-yellow/30 transition-all duration-300 flex flex-col justify-between h-full shadow-lg relative"
+              className="bg-slate-900 border border-slate-850 rounded-2xl overflow-hidden group hover:border-red-600/50 transition-all duration-300 flex flex-col justify-between h-full shadow-lg relative"
             >
               <div className="relative aspect-[16/10] overflow-hidden bg-slate-950">
                 <img
@@ -56,7 +56,7 @@ export default function Portfolio() {
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-100 transition-opacity duration-300" />
                 
                 {/* Category Badge */}
-                <span className="absolute top-4 left-4 bg-slate-950/80 backdrop-blur-sm border border-slate-800 text-[10px] font-bold text-brand-yellow px-2.5 py-1 rounded-lg uppercase tracking-wider">
+                <span className="absolute top-4 left-4 bg-slate-950/80 backdrop-blur-sm border border-slate-800 text-[10px] font-bold text-red-500 px-2.5 py-1 rounded-lg uppercase tracking-wider">
                   {project.category}
                 </span>
               </div>
@@ -91,7 +91,7 @@ export default function Portfolio() {
                       href={getWhatsAppInterestLink(project.title)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-xs font-extrabold text-slate-950 bg-brand-yellow hover:bg-brand-yellow-dark px-4 py-2 rounded-xl flex items-center gap-1.5 transition-colors"
+                      className="text-xs font-extrabold text-white bg-red-600 hover:bg-red-700 px-4 py-2 rounded-xl flex items-center gap-1.5 transition-colors shadow-md shadow-red-600/30"
                     >
                       Solicitar Igual
                       <Send className="w-3 h-3" />
